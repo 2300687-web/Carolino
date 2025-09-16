@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Web Page</title>
+</head>
+<body>
+
+<h1>Welcome to My Web Page</h1>
+
+<h2>Example 1: Using innerHTML</h2>
+<p id="demo1"></p>
+<script>
+document.getElementById("demo1").innerHTML = "<h3>Hello World</h3>";
+</script>
+
+<h2>Example 2: Using innerText</h2>
+<p id="demo2"></p>
+<script>
+document.getElementById("demo2").innerText = "Hello World";
+</script>
+
+<h2>Example 3: Using document.write()</h2>
+<p>My first paragraph.</p>
+<p>Never call <code>document.write()</code> after the document has finished loading, as it will overwrite the entire document.</p>
+<script>
+document.write(5 + 6);
+</script>
+
+<h2>Example 4: Button with document.write()</h2>
+<button type="button" onclick="document.write(5 + 6)">Click to Write</button>
+
+<h2>Example 5: Using window.alert()</h2>
+<script>
+window.alert(5 + 6);
+</script>
+
+<h2>Example 6: Using alert()</h2>
+<script>
+alert(5 + 6);
+</script>
+
+<h2>Example 7: Using console.log()</h2>
+<p>Open your browser's developer tools (press F12), then click on the "Console" tab to see the logged output.</p>
+<script>
+console.log(5 + 6);
+</script>
+
+<h2>Example 8: Using window.print()</h2>
+<p>Click the button below to print the current page.</p>
+<button onclick="window.print()">Print this page</button>
+
+</body>
+</html>

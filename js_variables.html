@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Variables and Constants</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        h1, h2 {
+            color: #333;
+        }
+        .container {
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>JavaScript Variables</h1>
+        <p>In this example, x, y, and z are variables declared with `let`.</p>
+        <p id="demo1"></p>
+    </div>
+
+    <div class="container">
+        <h2>JavaScript Constants</h2>
+        <p>In this example, x, y, and z are constants declared with `const`.</p>
+        <p id="demo2"></p>
+    </div>
+
+    <div class="container">
+        <h2>JavaScript Variables with Price</h2>
+        <p>In this example, `price1` and `price2` are constants, while `total` is a variable.</p>
+        <p id="demo3"></p>
+    </div>
+
+    <div class="container">
+        <h2>JavaScript Undeclared Variables (Corrected)</h2>
+        <p>This example has been corrected to use `let`. In modern JavaScript, it is best practice to always declare your variables to avoid creating unintended global variables.</p>
+        <p id="demo4"></p>
+    </div>
+
+    <div class="container">
+        <h2>JavaScript Strings and Numbers</h2>
+        <p>Strings are written with quotes. Numbers are written without quotes.</p>
+        <p id="demo5"></p>
+    </div>
+
+    <div class="container">
+        <h2>JavaScript Variable Assignment</h2>
+        <p>Create a variable, assign a value to it, and display it:</p>
+        <p id="demo6"></p>
+    </div>
+
+    <div class="container">
+        <h2>Multiple Variable Declarations</h2>
+        <p>You can declare many variables in one statement with `let` or `const`.</p>
+        <p id="demo7"></p>
+    </div>
+
+    <div class="container">
+        <h2>JavaScript Undefined Variables</h2>
+        <p>A variable declared without a value has the value of:</p>
+        <p id="demo8"></p>
+    </div>
+
+    <div class="container">
+        <h2>JavaScript Redeclared Variables</h2>
+        <p>Using `let` and `const` prevents accidental re-declaration in the same scope, which helps avoid bugs. This is a key reason `var` is no longer the standard.</p>
+        <p id="demo9"></p>
+    </div>
+
+    <div class="container">
+        <h2>JavaScript Addition Example 1</h2>
+        <p>The result of adding `5 + 2 + 3` is:</p>
+        <p id="demo10"></p>
+    </div>
+
+    <div class="container">
+        <h2>JavaScript Addition Example 2</h2>
+        <p>The result of adding `"John" + " " + "Doe"` is string concatenation:</p>
+        <p id="demo11"></p>
+    </div>
+
+    <div class="container">
+        <h2>JavaScript Addition with Strings</h2>
+        <p>The result of adding `"5" + 2 + 3` is string concatenation because the first operand is a string.</p>
+        <p id="demo12"></p>
+    </div>
+
+    <div class="container">
+        <h2>JavaScript Addition Example 3</h2>
+        <p>The result of adding `2 + 3 + "5"` is first arithmetic, then string concatenation.</p>
+        <p id="demo13"></p>
+    </div>
+
+    <div class="container">
+        <h2>JavaScript Variable Names</h2>
+        <p>The dollar sign is treated as a letter in JavaScript names.</p>
+        <p id="demo14"></p>
+    </div>
+
+    <div class="container">
+        <h2>JavaScript Variable Names</h2>
+        <p>The underscore is also treated as a letter in JavaScript names.</p>
+        <p id="demo15"></p>
+    </div>
+
+    <script>
+        let x = 5;
+        let y = 6;
+        let z = x + y;
+        document.getElementById("demo1").innerHTML = "The value of z is " + z;
+
+        const xConst = 5;
+        const yConst = 6;
+        const zConst = xConst + yConst;
+        document.getElementById("demo2").innerHTML = "The value of z is " + zConst;
+
+        const price1 = 5;
+        const price2 = 6;
+        let total = price1 + price2;
+        document.getElementById("demo3").innerHTML = "The total is: " + total;
+
+        let a = 5;
+        let b = 6;
+        let c = a + b;
+        document.getElementById("demo4").innerHTML = "The value of c is " + c;
+
+        const pi = 3.14;
+        let person = "John Doe";
+        let answer = 'Yes I am!';
+        document.getElementById("demo5").innerHTML = pi + "<br>" + person + "<br>" + answer;
+
+        let carName = "Volvo";
+        document.getElementById("demo6").innerHTML = carName;
+
+        let personName = "John Doe", car = "Volvo", price = 200;
+        document.getElementById("demo7").innerHTML = car;
+
+        let undefinedVar;
+        document.getElementById("demo8").innerHTML = undefinedVar;
+
+        let newCar = "Ford";
+        document.getElementById("demo9").innerHTML = newCar;
+
+        let addExample1 = 5 + 2 + 3;
+        document.getElementById("demo10").innerHTML = addExample1;
+
+        let addExample2 = "John" + " " + "Doe";
+        document.getElementById("demo11").innerHTML = addExample2;
+
+        let addExample3 = "5" + 2 + 3;
+        document.getElementById("demo12").innerHTML = addExample3;
+
+        let addExample4 = 2 + 3 + "5";
+        document.getElementById("demo13").innerHTML = addExample4;
+
+        let $$$ = 2;
+        let $myMoney = 5;
+        document.getElementById("demo14").innerHTML = $$$ + $myMoney;
+
+        let _x = 2;
+        let _100 = 5;
+        document.getElementById("demo15").innerHTML = _x + _100;
+    </script>
+
+</body>
+</html>
